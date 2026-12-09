@@ -12,6 +12,10 @@ app.get("/", (req: Request, res: Response) => {
   res.send("Hello world"); //process.env.OPENAI_API_KEY
 });
 
+app.get("/api/hello", (req: Request, res: Response) => {
+  res.json({ message: "Hello world!" }); //process.env.OPENAI_API_KEY
+});
+
 // start web server
 app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
