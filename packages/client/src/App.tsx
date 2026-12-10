@@ -11,14 +11,13 @@ function App() {
     try {
       const response = await fetch("/api/hello");
       const result = await response.json();
-      console.log(result);
       setMessage(result.message);
     } catch (err) {
-      console.log("err======", err);
+      console.log(err);
     }
   };
 
-  return <p>{message}</p>;
+  return <p className="font-bold p-4 text-3xl">{message}</p>;
 }
 
 export default App;

@@ -4,15 +4,17 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "dev" : "bun run index.ts",
     "typecheck": "bun check"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "concurrently": "^10.1.0"
   },
   "peerDependencies": {
     "typescript": "^7"
   },
-  "workspaces" : [
+  "workspaces": [
     "packages/*"
-]
+  ]
 }
