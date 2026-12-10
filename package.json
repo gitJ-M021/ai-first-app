@@ -1,20 +1,22 @@
 {
-  "name": "ai-first-app",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "dev" : "bun run index.ts",
-    "typecheck": "bun check"
-  },
-  "devDependencies": {
-    "@types/bun": "latest",
-    "concurrently": "^10.1.0"
-  },
-  "peerDependencies": {
-    "typescript": "^7"
-  },
-  "workspaces": [
-    "packages/*"
-  ]
+   "name": "ai-first-app",
+   "module": "index.ts",
+   "type": "module",
+   "private": true,
+   "scripts": {
+      "dev": "bun run index.ts",
+      "typecheck": "bun check",
+      "format": "prettier --write ."
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "concurrently": "^10.1.0",
+      "prettier": "^3.10.2"
+   },
+   "peerDependencies": {
+      "typescript": "^7"
+   },
+   "workspaces": [
+      "packages/*"
+   ]
 }
